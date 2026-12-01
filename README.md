@@ -54,7 +54,7 @@ We chose VS code because it has a good file management system allowing you to be
 
 - Status: Accepted
 - Date: November 9, 2026
-- Names: Elena Polonsky
+- Names: Elena Polonsky, Skye La Rosa, Ashley Foster
 
 ## 4. Data Transformation (Transform)
 
@@ -70,7 +70,7 @@ We chose to remove duplicate records because having the same records multiple ti
 
 - Status: Accepted
 - Date: November 9, 2026
-- Names: Elena Polonsky
+- Names: Elena Polonsky, Skye La Rosa, Ashley Foster
 
 ## 5. Data Storage (Load)
 
@@ -86,7 +86,7 @@ We chose to save our cleaned dataset as a CSV file because it is a simple format
 
 - Status: Accepted
 - Date: November 9, 2026
-- Names: Elena Polonsky
+- Names: Elena Polonsky, Skye La Rosa, Ashley Foster
 
 ## 6. Reading Data
 
@@ -102,7 +102,7 @@ We chose to use a Pandas data frame because it is easy to work with and easy to 
 
 - Status: Accepted
 - Date: November 9, 2026
-- Names: Elena Polonsky
+- Names: Elena Polonsky, Skye La Rosa, Ashley Foster
 
 ## 7. Exploratory Data Analysis
 
@@ -124,7 +124,7 @@ We used the IQR rule to find outliers since it gives us a percentage we can comp
 
 - Status: Accepted
 - Date: November 18, 2026
-- Names: Ashley Foster, Skye La Rosa
+- Names: Elena Polonsky, Skye La Rosa, Ashley Foster
 
 ## 8. Data Preprocessing
 
@@ -140,7 +140,7 @@ The dataframe was split into the two new dataframes for the model training and t
 
 - Status: Accepted
 - Date: November 18, 2026
-- Names: Ashley Foster, Skye La Rosa
+- Names: Elena Polonsky, Skye La Rosa, Ashley Foster
 
 ## 9. Feature Engineering
 
@@ -164,7 +164,7 @@ We ran PCA to find out if the 68 remaining features could be reduced to fewer co
 
 - Status: Accepted
 - Date: November 27, 2026
-- Names: Skye La Rosa
+- Names: Elena Polonsky, Skye La Rosa, Ashley Foster
 
 ## 10. Processed Data Loading
 
@@ -182,7 +182,7 @@ We saved the processed data as CSV files since we used the same format for the c
 
 - Status: Accepted
 - Date: November 27, 2026
-- Names: Skye La Rosa
+- Names: Elena Polonsky, Skye La Rosa, Ashley Foster
 
 ## 11. Model Selection and Training
 
@@ -210,7 +210,7 @@ We retrained on the full training set because more training data usually gives a
 
 - Status: Accepted
 - Date: November 27, 2026
-- Names: Skye La Rosa
+- Names: Elena Polonsky, Skye La Rosa, Ashley Foster
 
 ## 12. Model Evaluation
 
@@ -230,7 +230,7 @@ All five models scored above 0.98 on every metric except false alarm rate. The t
 
 - Status: Accepted
 - Date: November 27, 2026
-- Names: Skye La Rosa
+- Names: Elena Polonsky, Skye La Rosa, Ashley Foster
 
 ## 14. Concluding Remarks and Project Summary
 
